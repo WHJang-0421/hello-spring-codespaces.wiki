@@ -10,3 +10,4 @@ Serverlet & JSP 개요:
 - https://gmlwjd9405.github.io/2018/11/04/servlet-vs-jsp.html  
 - https://gmlwjd9405.github.io/2018/11/05/mvc-architecture.html  
 - https://gmlwjd9405.github.io/2018/10/29/web-application-structure.html  
+- https://velog.io/@tess/ejb%EC%9D%98-%EB%93%B1%EC%9E%A5 (ejb 말고 java bean만)  
