@@ -12,7 +12,7 @@ https://stackoverflow.com/questions/1471571/how-to-configure-postgresql-for-the-
 https://stackoverflow.com/questions/69676009/psql-error-connection-to-server-on-socket-var-run-postgresql-s-pgsql-5432  
 https://www.reddit.com/r/github/comments/117nl53/what_is_the_password_for_root_account_in_github/  
 
-- JPA와 hibernate:
+- JPA와 hibernate:  
 https://gompangs.tistory.com/entry/Springboot-JPAHibernate-%EA%B3%B5%EB%B6%80-%ED%8E%B8  
 https://velog.io/@poogie/No-Default-Constructor-For-Entity-%EC%98%A4%EB%A5%98  
 
