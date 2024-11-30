@@ -1,4 +1,4 @@
-- Optional: 
+- Optional:   
 https://mangkyu.tistory.com/70  
 https://velog.io/@wonizizi99/Optional%EC%9D%98-orElseorElseThrow-%EC%82%AC%EC%9A%A9%EB%B2%95  
 
